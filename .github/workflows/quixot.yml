@@ -37,7 +37,7 @@ jobs:
       run: yarn osuny build
 
     - name: Déploiement Quixot
-      run: npx --package=quixcli --yes quix deploy vincent-van-campen.vincentvancampen.quixot.osuny.site public/ --yes
+      run: npx --package=quixcli --yes quix deploy www.vincentvancampen.quixot.osuny.site public/ --yes
       env:
         AWS_ACCESS_KEY_ID: ${{ secrets.QUIXOT_ACCESS_KEY }}
         AWS_SECRET_ACCESS_KEY: ${{ secrets.QUIXOT_SECRET }}
